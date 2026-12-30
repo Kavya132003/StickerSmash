@@ -1,6 +1,6 @@
 import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 
-const EMOJIS = ['😎', '😂', '😍', '🥳', '👑', '❤️', '🌸', '🦋', '🔥', '⭐'];
+const EMOJIS = ['😎', '😂', '😍', '🥳', '👑', '❤️', '🌸', '🦋', '🔥', '⭐','🦄'];
 
 type Props = {
   visible: boolean;

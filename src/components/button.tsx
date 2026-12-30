@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   primary: {
-    backgroundColor: '#ffd33d',
+    backgroundColor: '#ff3df9',
   },
   label: {
     color: '#fff',
