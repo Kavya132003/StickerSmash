@@ -1,0 +1,11 @@
+url: http://localhost:8081
+---
+- launchApp
+- tapOn: "Use this photo"
+- assertVisible: "Start again"
+- tapOn: ".*Add a sticker.*"
+- assertVisible: "Choose a sticker"
+- tapOn: "👑"
+- assertNotVisible: "Choose a sticker"
+- assertVisible: "👑"
+- takeScreenshot: crown-added

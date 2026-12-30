@@ -1,56 +1,48 @@
-# Welcome to your Expo app 👋
+# StickerSmash 😎
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A small app for adding emoji stickers to your photos. It runs on Android and in the browser from the same code.
 
-## Get started
+## What you can do
 
-1. Install dependencies
+- Choose a photo from your device
+- Add as many stickers as you like
+- Drag a sticker anywhere on the photo
+- Double-tap a sticker to make it bigger or smaller
+- Save the picture to your gallery, or download it in the browser
 
-   ```bash
-   npm install
-   ```
+## Built with
 
-2. Start the app
+- Expo SDK 58, React Native and TypeScript
+- Expo Router for the Home and About tabs
+- Gesture Handler and Reanimated for dragging and resizing
+- React Native View Shot and Expo Media Library for saving
+- Maestro for testing
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Run it yourself
 
 ```bash
-npm run reset-project
+git clone https://github.com/Kavya132003/StickerSmash.git
+cd StickerSmash
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Press `w` to open it in the browser, or scan the QR code with Expo Go on your phone.
 
-### Other setup steps
+## Tests
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+The `maestro` folder has two UI tests that use the app like a person would:
 
-## Learn more
+- `about-tab.yaml` opens the About tab and comes back
+- `add-sticker.yaml` adds a crown sticker and checks that it appears
 
-To learn more about developing your project with Expo, look at the following resources:
+To run them, start the app, open the folder in [Maestro Studio](https://maestro.dev), choose the Chromium browser and click Run Test.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## What I changed from the tutorial
 
-## Join the community
+I started with the official [Expo tutorial](https://docs.expo.dev/tutorial/introduction/) and made two changes of my own:
 
-Join our community of developers creating universal apps.
+- **Many stickers:** the tutorial allows one sticker, so I changed it to a list.
+- **A layout fix:** a Maestro test showed that a button was cut off on short browser windows, so I made the photo shorter on the web.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Made by Kavya

@@ -1,0 +1,7 @@
+url: http://localhost:8081
+---
+- launchApp
+- tapOn: "About"
+- assertVisible: "Made by Kavya"
+- tapOn: "Home"
+- assertVisible: "Use this photo"
