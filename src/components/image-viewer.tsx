@@ -15,7 +15,7 @@ export default function ImageViewer({ imgSource, selectedImage }: Props) {
 const styles = StyleSheet.create({
   image: {
     width: 320,
-    height: Platform.OS === 'web' ? 340 : 440,
+    height: Platform.OS === 'web' ? 220 : 440,
     borderRadius: 18,
   },
 });

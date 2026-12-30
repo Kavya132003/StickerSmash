@@ -1,21 +1,21 @@
 import { Platform, StyleSheet, Text } from 'react-native';
 import {
-  GestureDetector,
-  usePanGesture,
-  useSimultaneousGestures,
-  useTapGesture,
+    GestureDetector,
+    usePanGesture,
+    useSimultaneousGestures,
+    useTapGesture,
 } from 'react-native-gesture-handler';
 import Animated, {
-  clamp,
-  useAnimatedStyle,
-  useSharedValue,
-  withSpring,
+    clamp,
+    useAnimatedStyle,
+    useSharedValue,
+    withSpring,
 } from 'react-native-reanimated';
 
 const SIZE = 96;
 const START = 16;
 const PHOTO_WIDTH = 320;
-const PHOTO_HEIGHT = Platform.OS === 'web' ? 340 : 440;
+const PHOTO_HEIGHT = Platform.OS === 'web' ? 220 : 440;
 
 type Props = {
   emoji: string;
